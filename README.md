@@ -11,7 +11,11 @@ Gestor visual con estética **Matrix** en Python para guardar sitios y servicios
 - **Eliminación de entradas:** borra nodos seleccionados con confirmación previa.
 - **Persistencia local (`matrix_lan_nodes.json`):** guarda la lista en disco dentro de una estructura con `version` y `"encoded": false` pensada para añadir codificación (`base64`) o cifrado (`cryptography.fernet`) más adelante.
 - **Interfaz estilo Matrix:** fondo oscuro y tipografía monoespaciada en tonos verdes (`#00FF41`).
+## Capturas de pantalla
 
+![Primera captura](Captura%20de%20pantalla_20261207_141105.png)
+
+![Segunda captura](Captura%20de%20pantalla_20261207_141245.png)
 ## Requisitos
 
 - **Python 3** (compatible con la versión con `tkinter` o la alternativa con `PySide6`).
